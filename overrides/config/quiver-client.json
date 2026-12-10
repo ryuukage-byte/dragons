@@ -1,0 +1,9 @@
+{
+  "hudEnabled": true,
+  "hudAnchor": "left_center",
+  "hudVisibility": "holding_weapon",
+  "hudScale": "game",
+  "showArrowName": false,
+  "invertScroll": false,
+  "showFullnessBar": true
+}

@@ -1,0 +1,10 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"irons_spellbooks:cursed_doll_spell_book","components":"{\"irons_spellbooks:affinity_data\":{bonuses:{\"irons_spellbooks:blood_slash\":1,\"irons_spellbooks:blood_step\":1}},\"irons_spellbooks:spell_container\":{data:[],maxSpells:10,mustEquip:1b,spellWheel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"irons_spellbooks:ruined_book"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wyrmroost:drake_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wyrmroost:purple_geode_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wyrmroost:purple_geode"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wyrmroost:purple_geode_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wyrmroost:purple_geode_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

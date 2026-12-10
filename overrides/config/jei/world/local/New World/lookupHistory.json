@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"magistuarmory:tin_flamebladedsword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:saddle"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

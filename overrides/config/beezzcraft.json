@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "queue": false,
+  "showMissing": true,
+  "sound": true,
+  "showNeeds": true,
+  "ctrlCount": 10,
+  "keyOnly": false,
+  "functionalClick": 1,
+  "gearPosition": 0,
+  "recent": [
+    "minecraft:wooden_axe",
+    "minecraft:stone_sword",
+    "minecraft:stone_pickaxe",
+    "minecraft:stick",
+    "minecraft:wooden_pickaxe",
+    "minecraft:acacia_planks",
+    "minecraft:crafting_table",
+    "minecraft:oak_planks"
+  ],
+  "counts": {
+    "minecraft:crafting_table": 2,
+    "minecraft:wooden_pickaxe": 2,
+    "minecraft:oak_planks": 5,
+    "minecraft:acacia_planks": 2,
+    "minecraft:stick": 2,
+    "minecraft:stone_pickaxe": 1,
+    "minecraft:stone_sword": 1,
+    "minecraft:wooden_axe": 1
+  }
+}
