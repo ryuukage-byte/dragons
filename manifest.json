@@ -223,6 +223,12 @@
  },
  {
   "folder": "mods",
+  "name": "crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+  "sha512": "2b1d0ef25172f06d17fcd960da555496253b0086f539cfe40e1560b4932ba918fb9a3da2a017f63a93033f9290cef064801def85359aa4ed7b5277dff76fd3e3",
+  "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/zEJAY7PW/crittersandcompanions-neoforge-1.21.1-2.7.1.jar"
+ },
+ {
+  "folder": "mods",
   "name": "cupboard-1.21.1-4.2.jar",
   "sha512": "c8e929b64464529c8d1dbbc90459926ddcd1b23cf65899fa076da2eb2e27c0dcef40b95bd266fc7328abf7bea83ddf5efd81b428459db35f2423453393abb304",
   "url": "https://mediafilez.forgecdn.net/files/8889/50/cupboard-1.21.1-4.2.jar"
@@ -630,6 +636,12 @@
  },
  {
   "folder": "mods",
+  "name": "naturalist-2.0.7-neoforge-1.21.1.jar",
+  "sha512": "5d56ec2d1e5f994c9b63cf7578e9ed1be2cd4f58a055503e32bdd90c80d9802af04d3f6e1eec08394180e196ce32b2c2e71df8ba19d918e77df1694c9007e7e1",
+  "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar"
+ },
+ {
+  "folder": "mods",
   "name": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
   "sha512": "5314b536bcb9a594a9cf2bbd46c82468d17e1559bd6c00da9d91e96c0814f50416799a011705f0d184bd731dac3f03dec009c76fea3d02b3556a6013f9649014",
   "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/nFniEtJV/NaturesCompass-1.21.1-3.4.0-neoforge.jar"
@@ -891,6 +903,12 @@
   "name": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
   "sha512": "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13",
   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
+ },
+ {
+  "folder": "mods",
+  "name": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+  "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
+  "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar"
  },
  {
   "folder": "mods",
