@@ -67,10 +67,10 @@ Jangan tekan Alt bersamaan dengan Tab (jongkok), karena Windows akan pindah jend
 
 ## Isi utama
 
-- **Petualangan:** Book of Dragons, Iron's Spells, Knight Quest, musket, quiver, glider, skill.
+- **Petualangan:** Book of Dragons, Iron's Spells, Knight Quest, Treasures of the Dead, musket, quiver, glider, skill.
 - **Santai:** Touhou Little Maid (bisa pakai sihir), Farmer's Delight, Hands On Delight, Icy's Better Horses.
 - **Dunia:** Terralith, Streams Reflowing, Towns and Towers, Villages (CTOV), Dungeons and Taverns,
-  Luki's Grand Capitals, Moog's Voyager Structures, seri YUNG's Better.
+  Luki's Grand Capitals, Moog's Voyager Structures, Explorify, seri YUNG's Better.
 - **Rasa:** Punchy + Punchy Moves, Fresh Animations, Patrix 32x, p1kl's 3D Items, Distant Horizons,
   shader Bliss (aktif), AmbientSounds, dynamic lights.
 
